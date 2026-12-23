@@ -1,0 +1,6 @@
+winner.json
+candidates.json
+out/
+__pycache__/
+*.log
+creds*.json
